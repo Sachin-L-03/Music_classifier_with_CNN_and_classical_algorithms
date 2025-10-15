@@ -1,0 +1,28 @@
+# Python cache and build files
+__pycache__/
+*.py[cod]
+*.egg-info/
+env/
+venv/
+build/
+dist/
+
+# Model checkpoints
+*.h5
+*.keras
+*.ckpt
+
+# Data files
+*.npz
+*.json
+*.csv
+*.wav
+*.mp3
+*.flac
+genere_dataset/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
